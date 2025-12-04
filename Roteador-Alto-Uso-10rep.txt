@@ -1,0 +1,722 @@
+
+                                      ARENA Simulation Results
+                         guilherme.trajano@grad.ufsc.br - License: STUDENT
+
+                                  Summary for Replication 1 of 10
+
+Project: Unnamed Project                                             Run execution date : 12/ 04/2025
+Analyst: guilherme.trajano@grad.ufsc.br                              Model revision date: 12/ 04/2025
+
+Replication ended at time      : 0.05 Hours 
+Base Time Units: Hours
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                              1.8659E-6  2.5456E-8  4.1667E-7  3.2457E-6  26778    
+Entity 1.NVATime                            .00000     .00000     .00000     .00000      26778    
+Entity 1.WaitTime                            1.1330E-4 (Corr)      4.3494E-6  1.6634E-4  26778    
+Entity 1.TranTime                           .00000     .00000     .00000     .00000      26778    
+Entity 1.OtherTime                          .00000     .00000     .00000     .00000      26778    
+Entity 1.TotalTime                           1.1516E-4 (Corr)      6.3981E-6  1.6870E-4  26778    
+Fisica.Queue.WaitingTime                     3.3096E-5 (Corr)     .00000      4.4539E-5  26819    
+Enlace.Queue.WaitingTime                     3.3794E-5 (Corr)      2.7778E-7  4.4086E-5  26805    
+ProcSaida3.Queue.WaitingTime                 3.1972E-5 (Corr)      2.0556E-6  4.3693E-5   3889    
+ProcSaida2.Queue.WaitingTime                 3.2065E-5 (Corr)      1.5000E-6  4.3554E-5   5810    
+ProcSaida1.Queue.WaitingTime                 3.1878E-5 (Corr)      1.4167E-6  4.3300E-5   9664    
+Repasse.Queue.WaitingTime                    3.2233E-5 (Corr)      5.5556E-7  4.3471E-5  19378    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                61.755     (Insuf)    .00000     92.000     59.000    
+Resource 1.NumberBusy                       1.0000     (Insuf)    .00000     1.0000     1.0000    
+Resource 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Resource 1.Utilization                      1.0000     (Insuf)    .00000     1.0000     1.0000    
+Fisica.Queue.NumberInQueue                  17.758     (Insuf)    .00000     39.000     18.000    
+Enlace.Queue.NumberInQueue                  18.120     (Insuf)    .00000     39.000     14.000    
+ProcSaida3.Queue.NumberInQueue              2.4870     (Insuf)    .00000     9.0000     1.0000    
+ProcSaida2.Queue.NumberInQueue              3.7273     (Insuf)    .00000     11.000     5.0000    
+ProcSaida1.Queue.NumberInQueue              6.1646     (Insuf)    .00000     13.000     8.0000    
+Repasse.Queue.NumberInQueue                 12.497     (Insuf)    .00000     15.000     12.000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+PerdasEntrada                                  7415  Infinite
+Saida1                                         9664  Infinite
+Saida3                                         3889  Infinite
+Saida2                                         5810  Infinite
+PerdasSaida                                       0  Infinite
+Perdas                                         7415  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           26837.    
+Entity 1.NumberOut                          26778.    
+Resource 1.NumberSeized                     92365.    
+Resource 1.ScheduledUtilization             1.0000    
+System.NumberOut                            26778.    
+
+Beginning replication 2 of 10
+
+                                      ARENA Simulation Results
+                         guilherme.trajano@grad.ufsc.br - License: STUDENT
+
+                                  Summary for Replication 2 of 10
+
+Project: Unnamed Project                                             Run execution date : 12/ 04/2025
+Analyst: guilherme.trajano@grad.ufsc.br                              Model revision date: 12/ 04/2025
+
+Replication ended at time      : 0.05 Hours 
+Base Time Units: Hours
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                              1.8458E-6  2.5317E-8  4.1667E-7  3.2486E-6  27070    
+Entity 1.NVATime                            .00000     .00000     .00000     .00000      27070    
+Entity 1.WaitTime                            1.1453E-4  1.0852E-6  4.1781E-6  1.6694E-4  27070    
+Entity 1.TranTime                           .00000     .00000     .00000     .00000      27070    
+Entity 1.OtherTime                          .00000     .00000     .00000     .00000      27070    
+Entity 1.TotalTime                           1.1637E-4  1.0698E-6  7.1763E-6  1.6953E-4  27070    
+Fisica.Queue.WaitingTime                     3.3664E-5  5.0980E-7 .00000      4.5594E-5  27120    
+Enlace.Queue.WaitingTime                     3.4224E-5  4.8170E-7  2.7778E-7  4.5609E-5  27098    
+ProcSaida3.Queue.WaitingTime                 3.2496E-5  4.6215E-7  8.8889E-7  4.3944E-5   3885    
+ProcSaida2.Queue.WaitingTime                 3.2458E-5  5.5121E-7  6.9444E-7  4.3664E-5   5868    
+ProcSaida1.Queue.WaitingTime                 3.2533E-5  5.3729E-7  5.5556E-7  4.3723E-5   9594    
+Repasse.Queue.WaitingTime                    3.2745E-5  5.5329E-7  6.1111E-7  4.4267E-5  19359    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                63.087     (Insuf)    .00000     94.000     72.000    
+Resource 1.NumberBusy                       1.0000     (Insuf)    .00000     1.0000     1.0000    
+Resource 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Resource 1.Utilization                      1.0000     (Insuf)    .00000     1.0000     1.0000    
+Fisica.Queue.NumberInQueue                  18.267     (Insuf)    .00000     42.000     22.000    
+Enlace.Queue.NumberInQueue                  18.556     (Insuf)    .00000     42.000     22.000    
+ProcSaida3.Queue.NumberInQueue              2.5259     (Insuf)    .00000     10.000     2.0000    
+ProcSaida2.Queue.NumberInQueue              3.8095     (Insuf)    .00000     11.000     1.0000    
+ProcSaida1.Queue.NumberInQueue              6.2450     (Insuf)    .00000     14.000     9.0000    
+Repasse.Queue.NumberInQueue                 12.681     (Insuf)    .00000     15.000     15.000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+PerdasEntrada                                  7723  Infinite
+Saida1                                         9594  Infinite
+Saida3                                         3885  Infinite
+Saida2                                         5868  Infinite
+PerdasSaida                                       0  Infinite
+Perdas                                         7723  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           27142.    
+Entity 1.NumberOut                          27070.    
+Resource 1.NumberSeized                     92924.    
+Resource 1.ScheduledUtilization             1.0000    
+System.NumberOut                            27070.    
+
+Beginning replication 3 of 10
+
+                                      ARENA Simulation Results
+                         guilherme.trajano@grad.ufsc.br - License: STUDENT
+
+                                  Summary for Replication 3 of 10
+
+Project: Unnamed Project                                             Run execution date : 12/ 04/2025
+Analyst: guilherme.trajano@grad.ufsc.br                              Model revision date: 12/ 04/2025
+
+Replication ended at time      : 0.05 Hours 
+Base Time Units: Hours
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                              1.8320E-6  2.7050E-8  4.1667E-7  3.2477E-6  27274    
+Entity 1.NVATime                            .00000     .00000     .00000     .00000      27274    
+Entity 1.WaitTime                            1.1328E-4  1.2498E-6  6.4725E-6  1.6178E-4  27274    
+Entity 1.TranTime                           .00000     .00000     .00000     .00000      27274    
+Entity 1.OtherTime                          .00000     .00000     .00000     .00000      27274    
+Entity 1.TotalTime                           1.1511E-4  1.2315E-6  8.9805E-6  1.6389E-4  27274    
+Fisica.Queue.WaitingTime                     3.3388E-5 (Corr)     .00000      4.4796E-5  27313    
+Enlace.Queue.WaitingTime                     3.4099E-5 (Corr)      4.1667E-7  4.4600E-5  27299    
+ProcSaida3.Queue.WaitingTime                 3.2185E-5  6.2559E-7  4.0161E-6  4.4110E-5   3848    
+ProcSaida2.Queue.WaitingTime                 3.2216E-5  6.5292E-7  1.2500E-6  4.2770E-5   5830    
+ProcSaida1.Queue.WaitingTime                 3.2219E-5  5.7859E-7  4.7013E-6  4.2959E-5   9622    
+Repasse.Queue.WaitingTime                    3.2492E-5  6.0757E-7  9.7222E-7  4.3549E-5  19313    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                62.858     (Insuf)    .00000     93.000     57.000    
+Resource 1.NumberBusy                       1.0000     (Insuf)    .00000     1.0000     1.0000    
+Resource 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Resource 1.Utilization                      1.0000     (Insuf)    .00000     1.0000     1.0000    
+Fisica.Queue.NumberInQueue                  18.245     (Insuf)    .00000     38.000     18.000    
+Enlace.Queue.NumberInQueue                  18.620     (Insuf)    .00000     38.000     14.000    
+ProcSaida3.Queue.NumberInQueue              2.4774     (Insuf)    .00000     10.000     2.0000    
+ProcSaida2.Queue.NumberInQueue              3.7572     (Insuf)    .00000     12.000     3.0000    
+ProcSaida1.Queue.NumberInQueue              6.2027     (Insuf)    .00000     14.000     7.0000    
+Repasse.Queue.NumberInQueue                 12.555     (Insuf)    .00000     15.000     12.000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+PerdasEntrada                                  7974  Infinite
+Saida1                                         9622  Infinite
+Saida3                                         3848  Infinite
+Saida2                                         5830  Infinite
+PerdasSaida                                       0  Infinite
+Perdas                                         7974  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           27331.    
+Entity 1.NumberOut                          27274.    
+Resource 1.NumberSeized                     93225.    
+Resource 1.ScheduledUtilization             1.0000    
+System.NumberOut                            27274.    
+
+Beginning replication 4 of 10
+
+                                      ARENA Simulation Results
+                         guilherme.trajano@grad.ufsc.br - License: STUDENT
+
+                                  Summary for Replication 4 of 10
+
+Project: Unnamed Project                                             Run execution date : 12/ 04/2025
+Analyst: guilherme.trajano@grad.ufsc.br                              Model revision date: 12/ 04/2025
+
+Replication ended at time      : 0.05 Hours 
+Base Time Units: Hours
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                              1.8678E-6  1.9255E-8  4.1667E-7  3.2426E-6  26744    
+Entity 1.NVATime                            .00000     .00000     .00000     .00000      26744    
+Entity 1.WaitTime                            1.1324E-4 (Corr)     .00000      1.6262E-4  26744    
+Entity 1.TranTime                           .00000     .00000     .00000     .00000      26744    
+Entity 1.OtherTime                          .00000     .00000     .00000     .00000      26744    
+Entity 1.TotalTime                           1.1511E-4 (Corr)      2.6084E-6  1.6512E-4  26744    
+Fisica.Queue.WaitingTime                     3.3059E-5 (Corr)     .00000      4.4068E-5  26795    
+Enlace.Queue.WaitingTime                     3.3745E-5 (Corr)     .00000      4.4403E-5  26773    
+ProcSaida3.Queue.WaitingTime                 3.1977E-5  4.7084E-7  6.1111E-7  4.1565E-5   3830    
+ProcSaida2.Queue.WaitingTime                 3.1819E-5  5.3721E-7  9.4444E-7  4.3413E-5   5876    
+ProcSaida1.Queue.WaitingTime                 3.1895E-5  4.3106E-7 .00000      4.2989E-5   9690    
+Repasse.Queue.WaitingTime                    3.2152E-5 (Corr)     .00000      4.3183E-5  19411    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                61.657     (Insuf)    .00000     96.000     63.000    
+Resource 1.NumberBusy                       .99986     (Insuf)    .00000     1.0000     1.0000    
+Resource 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Resource 1.Utilization                      .99986     (Insuf)    .00000     1.0000     1.0000    
+Fisica.Queue.NumberInQueue                  17.720     (Insuf)    .00000     45.000     12.000    
+Enlace.Queue.NumberInQueue                  18.076     (Insuf)    .00000     45.000     22.000    
+ProcSaida3.Queue.NumberInQueue              2.4511     (Insuf)    .00000     10.000     4.0000    
+ProcSaida2.Queue.NumberInQueue              3.7417     (Insuf)    .00000     11.000     4.0000    
+ProcSaida1.Queue.NumberInQueue              6.1825     (Insuf)    .00000     14.000     6.0000    
+Repasse.Queue.NumberInQueue                 12.486     (Insuf)    .00000     15.000     14.000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+PerdasEntrada                                  7348  Infinite
+Saida1                                         9690  Infinite
+Saida3                                         3830  Infinite
+Saida2                                         5876  Infinite
+PerdasSaida                                       0  Infinite
+Perdas                                         7348  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           26807.    
+Entity 1.NumberOut                          26744.    
+Resource 1.NumberSeized                     92375.    
+Resource 1.ScheduledUtilization             .99986    
+System.NumberOut                            26744.    
+
+Beginning replication 5 of 10
+
+                                      ARENA Simulation Results
+                         guilherme.trajano@grad.ufsc.br - License: STUDENT
+
+                                  Summary for Replication 5 of 10
+
+Project: Unnamed Project                                             Run execution date : 12/ 04/2025
+Analyst: guilherme.trajano@grad.ufsc.br                              Model revision date: 12/ 04/2025
+
+Replication ended at time      : 0.05 Hours 
+Base Time Units: Hours
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                              1.8350E-6  2.2288E-8  4.1667E-7  3.2487E-6  27230    
+Entity 1.NVATime                            .00000     .00000     .00000     .00000      27230    
+Entity 1.WaitTime                            1.1379E-4  6.9757E-7  1.1714E-6  1.5977E-4  27230    
+Entity 1.TranTime                           .00000     .00000     .00000     .00000      27230    
+Entity 1.OtherTime                          .00000     .00000     .00000     .00000      27230    
+Entity 1.TotalTime                           1.1562E-4  6.8783E-7  3.8284E-6  1.6262E-4  27230    
+Fisica.Queue.WaitingTime                     3.3471E-5  3.7151E-7 .00000      4.4056E-5  27280    
+Enlace.Queue.WaitingTime                     3.4160E-5  3.5591E-7 .00000      4.4385E-5  27256    
+ProcSaida3.Queue.WaitingTime                 3.2427E-5  3.8376E-7  5.1411E-6  4.2321E-5   3897    
+ProcSaida2.Queue.WaitingTime                 3.2417E-5  5.1198E-7  3.3009E-6  4.3176E-5   5772    
+ProcSaida1.Queue.WaitingTime                 3.2302E-5  4.1832E-7  2.7778E-7  4.2921E-5   9672    
+Repasse.Queue.WaitingTime                    3.2614E-5  4.2147E-7 .00000      4.3209E-5  19354    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                63.048     (Insuf)    .00000     89.000     74.000    
+Resource 1.NumberBusy                       1.0000     (Insuf)    .00000     1.0000     1.0000    
+Resource 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Resource 1.Utilization                      1.0000     (Insuf)    .00000     1.0000     1.0000    
+Fisica.Queue.NumberInQueue                  18.269     (Insuf)    .00000     36.000     24.000    
+Enlace.Queue.NumberInQueue                  18.629     (Insuf)    .00000     36.000     24.000    
+ProcSaida3.Queue.NumberInQueue              2.5274     (Insuf)    .00000     10.000     1.0000    
+ProcSaida2.Queue.NumberInQueue              3.7437     (Insuf)    .00000     10.000     4.0000    
+ProcSaida1.Queue.NumberInQueue              6.2502     (Insuf)    .00000     14.000     7.0000    
+Repasse.Queue.NumberInQueue                 12.628     (Insuf)    .00000     15.000     13.000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+PerdasEntrada                                  7889  Infinite
+Saida1                                         9672  Infinite
+Saida3                                         3897  Infinite
+Saida2                                         5772  Infinite
+PerdasSaida                                       0  Infinite
+Perdas                                         7889  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           27304.    
+Entity 1.NumberOut                          27230.    
+Resource 1.NumberSeized                     93231.    
+Resource 1.ScheduledUtilization             1.0000    
+System.NumberOut                            27230.    
+
+Beginning replication 6 of 10
+
+                                      ARENA Simulation Results
+                         guilherme.trajano@grad.ufsc.br - License: STUDENT
+
+                                  Summary for Replication 6 of 10
+
+Project: Unnamed Project                                             Run execution date : 12/ 04/2025
+Analyst: guilherme.trajano@grad.ufsc.br                              Model revision date: 12/ 04/2025
+
+Replication ended at time      : 0.05 Hours 
+Base Time Units: Hours
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                              1.8660E-6 (Corr)      4.1667E-7  3.2447E-6  26774    
+Entity 1.NVATime                            .00000     .00000     .00000     .00000      26774    
+Entity 1.WaitTime                            1.1368E-4 (Corr)      1.3006E-6  1.6431E-4  26774    
+Entity 1.TranTime                           .00000     .00000     .00000     .00000      26774    
+Entity 1.OtherTime                          .00000     .00000     .00000     .00000      26774    
+Entity 1.TotalTime                           1.1554E-4 (Corr)      4.4069E-6  1.6709E-4  26774    
+Fisica.Queue.WaitingTime                     3.3201E-5 (Corr)     .00000      4.4382E-5  26826    
+Enlace.Queue.WaitingTime                     3.3841E-5 (Corr)      2.7778E-7  4.3837E-5  26802    
+ProcSaida3.Queue.WaitingTime                 3.2098E-5  4.3414E-7  7.5000E-7  4.3715E-5   3895    
+ProcSaida2.Queue.WaitingTime                 3.2075E-5 (Corr)      1.3889E-7  4.2649E-5   5756    
+ProcSaida1.Queue.WaitingTime                 3.2068E-5 (Corr)      8.0556E-7  4.4035E-5   9741    
+Repasse.Queue.WaitingTime                    3.2322E-5 (Corr)     .00000      4.3568E-5  19405    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                61.964     (Insuf)    .00000     97.000     74.000    
+Resource 1.NumberBusy                       1.0000     (Insuf)    .00000     1.0000     1.0000    
+Resource 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Resource 1.Utilization                      1.0000     (Insuf)    .00000     1.0000     1.0000    
+Fisica.Queue.NumberInQueue                  17.819     (Insuf)    .00000     41.000     22.000    
+Enlace.Queue.NumberInQueue                  18.150     (Insuf)    .00000     41.000     24.000    
+ProcSaida3.Queue.NumberInQueue              2.5007     (Insuf)    .00000     9.0000     1.0000    
+ProcSaida2.Queue.NumberInQueue              3.6930     (Insuf)    .00000     12.000     4.0000    
+ProcSaida1.Queue.NumberInQueue              6.2513     (Insuf)    .00000     15.000     8.0000    
+Repasse.Queue.NumberInQueue                 12.549     (Insuf)    .00000     15.000     14.000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+PerdasEntrada                                  7382  Infinite
+Saida1                                         9741  Infinite
+Saida3                                         3895  Infinite
+Saida2                                         5756  Infinite
+PerdasSaida                                       0  Infinite
+Perdas                                         7382  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           26848.    
+Entity 1.NumberOut                          26774.    
+Resource 1.NumberSeized                     92425.    
+Resource 1.ScheduledUtilization             1.0000    
+System.NumberOut                            26774.    
+
+Beginning replication 7 of 10
+
+                                      ARENA Simulation Results
+                         guilherme.trajano@grad.ufsc.br - License: STUDENT
+
+                                  Summary for Replication 7 of 10
+
+Project: Unnamed Project                                             Run execution date : 12/ 04/2025
+Analyst: guilherme.trajano@grad.ufsc.br                              Model revision date: 12/ 04/2025
+
+Replication ended at time      : 0.05 Hours 
+Base Time Units: Hours
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                              1.8658E-6  2.0868E-8  4.1667E-7  3.2447E-6  26778    
+Entity 1.NVATime                            .00000     .00000     .00000     .00000      26778    
+Entity 1.WaitTime                            1.1348E-4  1.1843E-6  1.3889E-7  1.6102E-4  26778    
+Entity 1.TranTime                           .00000     .00000     .00000     .00000      26778    
+Entity 1.OtherTime                          .00000     .00000     .00000     .00000      26778    
+Entity 1.TotalTime                           1.1535E-4  1.1722E-6  2.1600E-6  1.6351E-4  26778    
+Fisica.Queue.WaitingTime                     3.3122E-5  4.8784E-7 .00000      4.4713E-5  26812    
+Enlace.Queue.WaitingTime                     3.3723E-5  4.9891E-7 .00000      4.3958E-5  26799    
+ProcSaida3.Queue.WaitingTime                 3.2032E-5  4.6966E-7  1.1111E-6  4.2580E-5   3914    
+ProcSaida2.Queue.WaitingTime                 3.1995E-5  4.6083E-7  1.3889E-7  4.3902E-5   5807    
+ProcSaida1.Queue.WaitingTime                 3.2002E-5  4.5494E-7  8.3333E-7  4.2584E-5   9706    
+Repasse.Queue.WaitingTime                    3.2252E-5  4.8402E-7 .00000      4.3357E-5  19442    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                61.826     (Insuf)    .00000     100.00     47.000    
+Resource 1.NumberBusy                       1.0000     (Insuf)    .00000     1.0000     1.0000    
+Resource 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Resource 1.Utilization                      1.0000     (Insuf)    .00000     1.0000     1.0000    
+Fisica.Queue.NumberInQueue                  17.764     (Insuf)    .00000     43.000     13.000    
+Enlace.Queue.NumberInQueue                  18.079     (Insuf)    .00000     43.000     12.000    
+ProcSaida3.Queue.NumberInQueue              2.5079     (Insuf)    .00000     9.0000     1.0000    
+ProcSaida2.Queue.NumberInQueue              3.7163     (Insuf)    .00000     11.000     3.0000    
+ProcSaida1.Queue.NumberInQueue              6.2159     (Insuf)    .00000     15.000     11.000    
+Repasse.Queue.NumberInQueue                 12.542     (Insuf)    .00000     15.000     6.0000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+PerdasEntrada                                  7351  Infinite
+Saida1                                         9706  Infinite
+Saida3                                         3914  Infinite
+Saida2                                         5807  Infinite
+PerdasSaida                                       0  Infinite
+Perdas                                         7351  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           26825.    
+Entity 1.NumberOut                          26778.    
+Resource 1.NumberSeized                     92480.    
+Resource 1.ScheduledUtilization             1.0000    
+System.NumberOut                            26778.    
+
+Beginning replication 8 of 10
+
+                                      ARENA Simulation Results
+                         guilherme.trajano@grad.ufsc.br - License: STUDENT
+
+                                  Summary for Replication 8 of 10
+
+Project: Unnamed Project                                             Run execution date : 12/ 04/2025
+Analyst: guilherme.trajano@grad.ufsc.br                              Model revision date: 12/ 04/2025
+
+Replication ended at time      : 0.05 Hours 
+Base Time Units: Hours
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                              1.8530E-6 (Corr)      4.1667E-7  3.2457E-6  26966    
+Entity 1.NVATime                            .00000     .00000     .00000     .00000      26966    
+Entity 1.WaitTime                            1.1407E-4 (Corr)      4.6356E-6  1.6397E-4  26966    
+Entity 1.TranTime                           .00000     .00000     .00000     .00000      26966    
+Entity 1.OtherTime                          .00000     .00000     .00000     .00000      26966    
+Entity 1.TotalTime                           1.1593E-4 (Corr)      7.2709E-6  1.6629E-4  26966    
+Fisica.Queue.WaitingTime                     3.3418E-5 (Corr)     .00000      4.4165E-5  27001    
+Enlace.Queue.WaitingTime                     3.4066E-5 (Corr)      2.7778E-7  4.3886E-5  26992    
+ProcSaida3.Queue.WaitingTime                 3.2300E-5 (Corr)      1.5833E-6  4.2522E-5   3937    
+ProcSaida2.Queue.WaitingTime                 3.2296E-5  5.7633E-7  1.2222E-6  4.3359E-5   5791    
+ProcSaida1.Queue.WaitingTime                 3.2318E-5  4.6942E-7  2.7778E-7  4.2662E-5   9639    
+Repasse.Queue.WaitingTime                    3.2555E-5 (Corr)     .00000      4.3218E-5  19378    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                62.579     (Insuf)    .00000     100.00     48.000    
+Resource 1.NumberBusy                       1.0000     (Insuf)    .00000     1.0000     1.0000    
+Resource 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Resource 1.Utilization                      1.0000     (Insuf)    .00000     1.0000     1.0000    
+Fisica.Queue.NumberInQueue                  18.049     (Insuf)    .00000     43.000     13.000    
+Enlace.Queue.NumberInQueue                  18.392     (Insuf)    .00000     43.000     8.0000    
+ProcSaida3.Queue.NumberInQueue              2.5435     (Insuf)    .00000     9.0000     1.0000    
+ProcSaida2.Queue.NumberInQueue              3.7415     (Insuf)    .00000     12.000     4.0000    
+ProcSaida1.Queue.NumberInQueue              6.2325     (Insuf)    .00000     14.000     6.0000    
+Repasse.Queue.NumberInQueue                 12.619     (Insuf)    .00000     15.000     15.000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+PerdasEntrada                                  7599  Infinite
+Saida1                                         9639  Infinite
+Saida3                                         3937  Infinite
+Saida2                                         5791  Infinite
+PerdasSaida                                       0  Infinite
+Perdas                                         7599  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           27014.    
+Entity 1.NumberOut                          26966.    
+Resource 1.NumberSeized                     92738.    
+Resource 1.ScheduledUtilization             1.0000    
+System.NumberOut                            26966.    
+
+Beginning replication 9 of 10
+
+                                      ARENA Simulation Results
+                         guilherme.trajano@grad.ufsc.br - License: STUDENT
+
+                                  Summary for Replication 9 of 10
+
+Project: Unnamed Project                                             Run execution date : 12/ 04/2025
+Analyst: guilherme.trajano@grad.ufsc.br                              Model revision date: 12/ 04/2025
+
+Replication ended at time      : 0.05 Hours 
+Base Time Units: Hours
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                              1.8594E-6  2.8058E-8  4.1667E-7  3.2466E-6  26867    
+Entity 1.NVATime                            .00000     .00000     .00000     .00000      26867    
+Entity 1.WaitTime                            1.1327E-4  1.4222E-6  3.6742E-6  1.6828E-4  26867    
+Entity 1.TranTime                           .00000     .00000     .00000     .00000      26867    
+Entity 1.OtherTime                          .00000     .00000     .00000     .00000      26867    
+Entity 1.TotalTime                           1.1513E-4  1.4089E-6  6.1064E-6  1.7061E-4  26867    
+Fisica.Queue.WaitingTime                     3.3158E-5  6.0520E-7 .00000      4.7924E-5  26913    
+Enlace.Queue.WaitingTime                     3.3819E-5  5.5369E-7  2.7778E-7  4.6702E-5  26895    
+ProcSaida3.Queue.WaitingTime                 3.1886E-5  5.8809E-7  7.5000E-7  4.5126E-5   3823    
+ProcSaida2.Queue.WaitingTime                 3.1964E-5  5.8037E-7  9.4444E-7  4.5495E-5   5924    
+ProcSaida1.Queue.WaitingTime                 3.1952E-5  6.2088E-7  6.1111E-7  4.6456E-5   9640    
+Repasse.Queue.WaitingTime                    3.2221E-5  6.2287E-7  4.1667E-7  4.6368E-5  19402    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                61.949     (Insuf)    .00000     99.000     64.000    
+Resource 1.NumberBusy                       1.0000     (Insuf)    .00000     1.0000     1.0000    
+Resource 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Resource 1.Utilization                      1.0000     (Insuf)    .00000     1.0000     1.0000    
+Fisica.Queue.NumberInQueue                  17.853     (Insuf)    .00000     40.000     18.000    
+Enlace.Queue.NumberInQueue                  18.197     (Insuf)    .00000     40.000     18.000    
+ProcSaida3.Queue.NumberInQueue              2.4385     (Insuf)    .00000     8.0000     1.0000    
+ProcSaida2.Queue.NumberInQueue              3.7880     (Insuf)    .00000     11.000     4.0000    
+ProcSaida1.Queue.NumberInQueue              6.1642     (Insuf)    .00000     14.000     10.000    
+Repasse.Queue.NumberInQueue                 12.507     (Insuf)    .00000     15.000     12.000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+PerdasEntrada                                  7481  Infinite
+Saida1                                         9640  Infinite
+Saida3                                         3823  Infinite
+Saida2                                         5923  Infinite
+PerdasSaida                                       0  Infinite
+Perdas                                         7481  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           26931.    
+Entity 1.NumberOut                          26867.    
+Resource 1.NumberSeized                     92597.    
+Resource 1.ScheduledUtilization             1.0000    
+System.NumberOut                            26867.    
+
+Beginning replication 10 of 10
+
+                                      ARENA Simulation Results
+                         guilherme.trajano@grad.ufsc.br - License: STUDENT
+
+                                  Summary for Replication 10 of 10
+
+Project: Unnamed Project                                             Run execution date : 12/ 04/2025
+Analyst: guilherme.trajano@grad.ufsc.br                              Model revision date: 12/ 04/2025
+
+Replication ended at time      : 0.05 Hours 
+Base Time Units: Hours
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Entity 1.VATime                              1.8747E-6  2.6336E-8  4.1667E-7  3.2447E-6  26653    
+Entity 1.NVATime                            .00000     .00000     .00000     .00000      26653    
+Entity 1.WaitTime                            1.1268E-4  1.0036E-6  5.2618E-6  1.6235E-4  26653    
+Entity 1.TranTime                           .00000     .00000     .00000     .00000      26653    
+Entity 1.OtherTime                          .00000     .00000     .00000     .00000      26653    
+Entity 1.TotalTime                           1.1455E-4  9.8732E-7  7.8852E-6  1.6529E-4  26653    
+Fisica.Queue.WaitingTime                     3.2815E-5  4.8584E-7 .00000      4.3813E-5  26702    
+Enlace.Queue.WaitingTime                     3.3453E-5  4.8893E-7  2.7778E-7  4.3575E-5  26679    
+ProcSaida3.Queue.WaitingTime                 3.1687E-5  5.2009E-7  7.5173E-6  4.2137E-5   3958    
+ProcSaida2.Queue.WaitingTime                 3.1685E-5  5.5405E-7  6.0561E-6  4.2748E-5   5791    
+ProcSaida1.Queue.WaitingTime                 3.1661E-5  4.9406E-7  1.5000E-6  4.2197E-5   9700    
+Repasse.Queue.WaitingTime                    3.1936E-5  4.5381E-7  5.5556E-7  4.2365E-5  19460    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                61.140     (Insuf)    .00000     91.000     60.000    
+Resource 1.NumberBusy                       1.0000     (Insuf)    .00000     1.0000     1.0000    
+Resource 1.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Resource 1.Utilization                      1.0000     (Insuf)    .00000     1.0000     1.0000    
+Fisica.Queue.NumberInQueue                  17.526     (Insuf)    .00000     38.000     11.000    
+Enlace.Queue.NumberInQueue                  17.856     (Insuf)    .00000     38.000     23.000    
+ProcSaida3.Queue.NumberInQueue              2.5088     (Insuf)    .00000     9.0000     1.0000    
+ProcSaida2.Queue.NumberInQueue              3.6706     (Insuf)    .00000     12.000     3.0000    
+ProcSaida1.Queue.NumberInQueue              6.1438     (Insuf)    .00000     14.000     7.0000    
+Repasse.Queue.NumberInQueue                 12.433     (Insuf)    .00000     15.000     14.000    
+
+                                             COUNTERS
+
+Identifier                                    Count   Limit
+_____________________________________________________________
+
+PerdasEntrada                                  7205  Infinite
+Saida1                                         9699  Infinite
+Saida3                                         3958  Infinite
+Saida2                                         5791  Infinite
+PerdasSaida                                       0  Infinite
+Perdas                                         7205  Infinite
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           26713.    
+Entity 1.NumberOut                          26653.    
+Resource 1.NumberSeized                     92290.    
+Resource 1.ScheduledUtilization             1.0000    
+System.NumberOut                            26653.    
+
+
+                                      ARENA Simulation Results
+                         guilherme.trajano@grad.ufsc.br - License: STUDENT
+
+                                 Output Summary for 10 Replications
+
+Project: Unnamed Project                                             Run execution date : 12/ 04/2025
+Analyst: guilherme.trajano@grad.ufsc.br                              Model revision date: 12/ 04/2025
+
+
+                                             OUTPUTS
+
+Identifier                                 Average    Half-width Minimum    Maximum # Replications
+___________________________________________________________________________________________________
+
+Entity 1.NumberIn                           26975.     154.68     26713.     27331.     10
+Entity 1.NumberOut                          26913.     153.10     26653.     27274.     10
+Resource 1.NumberSeized                     92665.     252.05     92290.     93231.     10
+Resource 1.ScheduledUtilization             .99999      3.1239E-5 .99986     1.0000     10
+System.NumberOut                            26913.     153.10     26653.     27274.     10
+
+Simulation run time: 21.22 minutes.
+Simulation run complete.
